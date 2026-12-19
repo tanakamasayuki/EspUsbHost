@@ -1,6 +1,8 @@
 # Changelog / 変更履歴
 
 ## Unreleased
+- (EN) Examples that draw on a display use LovyanGFX 1.3.1 (was 1.3.0). The tests use pytest-embedded 2.12.0 and pytest-embedded-arduino-cli 1.13.0.
+- (JA) 画面に描くexampleのLovyanGFXを1.3.1にした（これまでは1.3.0）。テストのpytest-embeddedを2.12.0、pytest-embedded-arduino-cliを1.13.0にした。
 - (EN) Fix `ccidEscape()` sending message type 0x6E, which CCID 1.1 section 6.1 assigns to PC_to_RDR_IccClock; PC_to_RDR_Escape is 0x6B. A reader that follows the specification took every Escape for an IccClock, so no Escape reached it (a Sony RC-S300 failed all of them). EspUsbDevice made the same mistake on its side, so ESP to ESP it worked; its fix lands in the same round, and an EspUsbDevice from before that fix no longer answers this version's Escape. The new `peer/ccid` fails without the change against an EspUsbDevice with the fix.
 - (JA) `ccidEscape()` が送るメッセージ番号を直した。0x6EはCCID 1.1の6.1節でPC_to_RDR_IccClockで、PC_to_RDR_Escapeは0x6B。規格どおりのリーダーはEscapeをIccClockとして受け取るので、Escapeが1つも通らなかった（Sony RC-S300では全部失敗）。EspUsbDevice側も同じ間違いをしていたのでESPどうしでは通っていた。EspUsbDevice側も同時に直したので、修正前のEspUsbDeviceはこの版のEscapeに答えない。新しい `peer/ccid` は、修正済みのEspUsbDeviceを相手に、変更前のコードで落ちる。
 - (EN) The test peers use EspUsbDevice 3.4.1 (was 3.3.0). Every profile that takes EspUsbDevice from the catalog has a `<name>_local` copy that takes it from `../EspUsbDevice`, in no combo, for testing against an EspUsbDevice that is not released yet (see tests/README.md).

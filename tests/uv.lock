@@ -322,7 +322,7 @@ wheels = [
 
 [[package]]
 name = "pytest-embedded"
-version = "2.10.1"
+version = "2.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "filelock", version = "4.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -330,14 +330,14 @@ dependencies = [
     { name = "pexpect" },
     { name = "pytest" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/31/12/4bc86a8cff1d9c652dcfb8ebaf0749b34b8e563c70db63091ae04a001204/pytest_embedded-2.10.1.tar.gz", hash = "sha256:1da0adec8191a6b0ee22730aa25fa8c7f5d6626d4b73aea91f4190446c69e007", size = 39343, upload-time = "2026-11-23T14:58:02.672Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ff/b4/7c8b8178e72ef9ee8ac481024938c6c56c9a8442a4c97d72d4532263dd03/pytest_embedded-2.12.0.tar.gz", hash = "sha256:186678d931d6121efb47ddeed9763079d5a480e09899508df1d3656d643427e4", size = 44480, upload-time = "2026-12-04T12:02:19.898Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d0/ce/e398d563cf39556321a20637c6976361b3f89ceff704134eba6a8662c337/pytest_embedded-2.10.1-py3-none-any.whl", hash = "sha256:87206d0b6df342bd8cf942869f438b51bf888deedf6c5fb927e9528f9bc718e3", size = 35544, upload-time = "2026-11-23T14:58:01.302Z" },
+    { url = "https://files.pythonhosted.org/packages/84/96/210656db70b1c81bda2533a30c40dfdda4e2c0ba68a33d18209d05982f07/pytest_embedded-2.12.0-py3-none-any.whl", hash = "sha256:0869427dbc5eafcd336f4b4e5762dd33c308e88df0c14a62937cd199d06d31d9", size = 38100, upload-time = "2026-12-04T12:02:18.554Z" },
 ]
 
 [[package]]
 name = "pytest-embedded-arduino-cli"
-version = "1.12.0"
+version = "1.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "portalocker" },
@@ -346,22 +346,22 @@ dependencies = [
     { name = "pytest-embedded-serial" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ce/4f/b8646ef1edb324934e693e15efbfa6df952754860161cd7b04a52bd04d1e/pytest_embedded_arduino_cli-1.12.0.tar.gz", hash = "sha256:1aa9b8652229ea7cf4782632ae1d6cc75db5aff6b90bcb6d68946c38b2289a2b", size = 377739, upload-time = "2026-11-13T03:04:13.249Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d5/27/31748876acbebd809583a818d17398679888af7459db23de3fb397fcf1b5/pytest_embedded_arduino_cli-1.13.0.tar.gz", hash = "sha256:0e68a5a2205589100338eabaff53b7517740132af9fde219fe05d963b6f5c99e", size = 380152, upload-time = "2026-12-17T01:21:03.36Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0e/be/a966fb679fd9dd8eb92afc0c4f03cc0068cea250413ff10990c249cf5295/pytest_embedded_arduino_cli-1.12.0-py3-none-any.whl", hash = "sha256:1fdbe5c946f60b9252c28c82e3814e9b983425d72cc26915f3d76c0e76278da2", size = 59417, upload-time = "2026-11-13T03:04:11.828Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/89/712d5751673c73f14f8527ec5653a60cfbba20fe4732698a5d5a8b61c81f/pytest_embedded_arduino_cli-1.13.0-py3-none-any.whl", hash = "sha256:798120b857feb2d50552035812142eb738b7ba4b9b685b7abbcc1e65e84abe1c", size = 59414, upload-time = "2026-12-17T01:21:02.045Z" },
 ]
 
 [[package]]
 name = "pytest-embedded-serial"
-version = "2.10.1"
+version = "2.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyserial" },
     { name = "pytest-embedded" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/36/9a/9161695e0731399207ff0c499fe362a4ce4c577d8658fee650329a2cf54a/pytest_embedded_serial-2.10.1.tar.gz", hash = "sha256:f5715a0dd5f577c1e76df5832224d84c1bbdfa0ff3da7b59372049aaa4ea1c94", size = 5964, upload-time = "2026-11-23T14:58:04.747Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4d/9e/6c6a2d8b7cb17a120eff9eb5e97b519161ec869aa1310a8c30faf33deaf6/pytest_embedded_serial-2.12.0.tar.gz", hash = "sha256:319e9282b15ea97e74774fac8af826248519072ad3f1bf238444382e5d7e2a4d", size = 5966, upload-time = "2026-12-04T12:02:21.734Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/24/bf3079b52eb0c6d19e731d9f0ba3dde285dbcbcf2514c829163aed4efd95/pytest_embedded_serial-2.10.1-py3-none-any.whl", hash = "sha256:e25bd5d8c7d382c9dced17d6b3a4a1ae1b2e3eab797a65cb6ae141c29f291851", size = 6337, upload-time = "2026-11-23T14:58:03.563Z" },
+    { url = "https://files.pythonhosted.org/packages/61/85/32d31c30de5f836b1d466cd78ef96836edf7f25cee960710b8ee4669d2b1/pytest_embedded_serial-2.12.0-py3-none-any.whl", hash = "sha256:c8ac6f92462d46636455f83640db9ac38b2a08aa65fd797c186612480dd3e471", size = 6340, upload-time = "2026-12-04T12:02:20.805Z" },
 ]
 
 [[package]]
