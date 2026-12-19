@@ -207,6 +207,17 @@ For always-connected test setups, configure dedicated ports such as
 manual tests, and probes, use `TEST_SERIAL_PORT_ESP32S3` and
 `TEST_SERIAL_PORT_ESP32P4`.
 
+Every profile that takes EspUsbDevice from the catalog (the peer devices,
+`p4_loopback`, `p4_psram`, ...) has a `<name>_local` copy that takes it from a
+checkout next to this repository (`../EspUsbDevice`) instead. The copies are in
+no combo, so `--combo all` never runs them. Name one in an unnamed combo to test
+against an EspUsbDevice that is not released yet, for example
+`--combo primary=s3_host,device=s3_device_local` or
+`--combo primary=p4_loopback_local`. They need their own port keys
+(`TEST_SERIAL_PORT_PEER_DEVICE_S3_DEVICE_LOCAL` and so on) with the same port as
+the profile they copy. EspUsbDevice's tests have the same `*_local` copies of
+their host profiles, so either library can be released first.
+
 ### sketch.yaml and profiles
 
 Each test sketch has a `sketch.yaml` that declares board profiles:

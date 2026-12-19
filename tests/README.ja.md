@@ -154,6 +154,8 @@ g++でホストPC上で実行する、純粋なC++／データ変換のテスト
 
 常時接続するテスト設備では `TEST_SERIAL_PORT_S3_HOST`、`TEST_SERIAL_PORT_PEER_DEVICE_S3_DEVICE` のように専用ポートを設定します。`examples/`、手動テスト、プローブのような個別実行では `TEST_SERIAL_PORT_ESP32S3`、`TEST_SERIAL_PORT_ESP32P4` を使います。
 
+EspUsbDevice をカタログから取る profile（peer の device、`p4_loopback`、`p4_psram` など）には、それぞれ `<名前>_local` の写しがあります。写しは EspUsbDevice を、このリポジトリの隣の作業ツリー（`../EspUsbDevice`）から取ります。combo には入れていないので、`--combo all` では実行されません。まだ公開していない EspUsbDevice と組み合わせて試すときに、名前のない combo で指定します（例：`--combo primary=s3_host,device=s3_device_local`、`--combo primary=p4_loopback_local`）。port は、写した元と同じものを別の key（`TEST_SERIAL_PORT_PEER_DEVICE_S3_DEVICE_LOCAL` など）で書きます。EspUsbDevice の試験にも Host 側の profile の `*_local` があるので、どちらのライブラリから先にリリースしても構いません。
+
 ### sketch.yaml とプロファイル
 
 各テストスケッチには、ボードプロファイルを定義する `sketch.yaml` があります：
