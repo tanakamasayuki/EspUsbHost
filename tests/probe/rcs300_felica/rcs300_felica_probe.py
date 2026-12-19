@@ -6,7 +6,9 @@ Purpose:
     APDU dialect and the exact data objects the reader accepts.
 
 Findings (this probe established the sequence the example now uses):
-    - PC_to_RDR_Escape (0x6e) is not supported at all -- every payload fails. The
+    - PC_to_RDR_Escape is not supported at all -- every payload fails. (At the
+      time ccidEscape() sent 0x6e, which is IccClock; Escape is 0x6b. Not
+      retried since.) The
       pseudo APDUs go out over PC_to_RDR_XfrBlock (0x6f), i.e. ccidTransfer().
     - The pseudo APDU is FF 50 00 <P2> <Lc> <objects> 00, P2 selecting the object
       group: 00 manage session, 01 transparent exchange, 02 switch protocol. The

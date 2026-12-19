@@ -28,7 +28,7 @@ constexpr uint8_t USB_CCID_DESCRIPTOR_LENGTH = 54;
 constexpr uint8_t CCID_PC_TO_RDR_ICC_POWER_ON = 0x62;
 constexpr uint8_t CCID_PC_TO_RDR_ICC_POWER_OFF = 0x63;
 constexpr uint8_t CCID_PC_TO_RDR_GET_SLOT_STATUS = 0x65;
-constexpr uint8_t CCID_PC_TO_RDR_ESCAPE = 0x6e;
+constexpr uint8_t CCID_PC_TO_RDR_ESCAPE = 0x6b; // CCID 1.1 6.1 (0x6e is IccClock)
 constexpr uint8_t CCID_PC_TO_RDR_XFR_BLOCK = 0x6f;
 constexpr uint8_t CCID_PC_TO_RDR_ABORT = 0x72;
 
