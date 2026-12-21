@@ -1,6 +1,8 @@
 # Changelog / 変更履歴
 
 ## Unreleased
+- (EN) The test peers use EspUsbDevice 3.4.2 (was 3.4.1), the first release with its CCID Escape fix, so `peer/ccid` passes on the regular combos again.
+- (JA) テストのpeerのEspUsbDeviceを3.4.2にした（これまでは3.4.1）。CCIDのEscapeの修正が入った最初の版なので、`peer/ccid` が通常のcomboでも通る。
 
 ## 2.11.2
 - (EN) Examples that draw on a display use LovyanGFX 1.3.1 (was 1.3.0). The tests use pytest-embedded 2.12.0 and pytest-embedded-arduino-cli 1.13.0.
